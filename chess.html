@@ -1607,7 +1607,7 @@
         }
 
         // =====================================================================
-        // LEFT AI CHAT BOX CONNECTED TO /api/tutor WITH LIVE BOARD FEN CONTEXT
+        // LEFT AI CHAT BOX CONNECTED TO https://badge-nursing-she-pavilion.trycloudflare.com/api/tutor WITH LIVE BOARD FEN CONTEXT
         // =====================================================================
         function appendChatMessage(role, text) {
             const container = document.getElementById('chessChatMessages');
@@ -1646,7 +1646,7 @@
                 formData.append('message', boardStateContext);
                 formData.append('history', JSON.stringify(chatHistory.slice(-10)));
 
-                const res = await fetch('/api/tutor', {
+                const res = await fetch('https://badge-nursing-she-pavilion.trycloudflare.com/api/tutor', {
                     method: 'POST',
                     body: formData
                 });
