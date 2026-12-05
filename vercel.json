@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/ai", "destination": "/ai.html" },
+    { "source": "/chess", "destination": "/chess.html" },
+    { "source": "/vault", "destination": "/vault.html" },
+    { "source": "/calendar", "destination": "/calendar.html" }
+  ]
+}
