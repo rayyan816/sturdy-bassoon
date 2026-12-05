@@ -1071,7 +1071,7 @@ l<!DOCTYPE html>
 
                 clearPendingFile();
 
-                const res = await fetch('/api/tutor', { method: 'POST', body: formData });
+                const res = await fetch('https://badge-nursing-she-pavilion.trycloudflare.com/api/tutor', { method: 'POST', body: formData });
                 const data = await res.json();
                 appendMessage('ai', data.reply || 'Let us break this down step by step.');
             } catch (err) {
